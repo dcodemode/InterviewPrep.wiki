@@ -5,3 +5,21 @@ Easy
 
 1. [Get Middle Element](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/GetMiddleElement.java)
 2. [Delete Key in a Linked List](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/DeleteKey.java)
+
+
+## Trees
+
+**_Traversal:_**
+1. BFS Traversal
+2. DFS Traversal 
+3. InOrder Iterative Traversal
+4. InOrder Morris Traversal
+5. Print LevelOrder LineByLine
+6. PostOrder Iterative
+7. PreOrder Iterative
+8. Reverse LevelOrder Traversal
+
+**_Construction:_**
+1. Construct a tree given in-order and preorder traversal
+2. Construct a tree from In-order and Level order traversals
+3. Construct Complete binary from a Linked List
