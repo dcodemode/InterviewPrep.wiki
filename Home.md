@@ -28,3 +28,9 @@ Easy
 6. Construct Binary Tree from String with bracket representation (To Do)
 7. Convert a given Binary Tree to Doubly Linked List (To Do)
 
+**_Checking:_**
+1. Check for Children Sum Property in a Binary Tree
+2. Check if a given Binary Tree is SumTree
+3. Check sum of Covered and Uncovered nodes of Binary Tree (Revise Sum method)
+4. Check if two nodes are cousins in a Binary Tree (Revise getParent method)
+5. Check if removing an edge can divide a Binary Tree in two halves (Revise size method)
