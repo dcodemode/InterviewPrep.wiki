@@ -23,3 +23,8 @@ Easy
 1. Construct a tree given in-order and preorder traversal
 2. Construct a tree from In-order and Level order traversals
 3. Construct Complete binary from a Linked List
+4. Construct Complete binary from a Linked List
+5. Construct Special Binary Tree from given In-order traversal
+6. Construct Binary Tree from String with bracket representation (To Do)
+7. Convert a given Binary Tree to Doubly Linked List (To Do)
+
