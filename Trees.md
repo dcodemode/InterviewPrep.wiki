@@ -28,4 +28,4 @@
 10. Print all root to leaf paths with there relative positions (To Do)
 11. [Check if there is a root to leaf path with given sequence](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/CheckIfRootToLeafPathWithGivenSequence.java)
 12. [Check if root to leaf path sum equal to a given number](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/CheckIfRootToLeafPathSumEqualToGivenNumber.java)
-13. [Given a binary tree, print out all of its root-to-leaf paths one per line (TO-DO)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/FindAllRootToLeafPaths.java)
+13. [Given a binary tree, print out all of its root-to-leaf paths one per line (To Do)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/FindAllRootToLeafPaths.java)
