@@ -34,3 +34,6 @@ Easy
 3. Check sum of Covered and Uncovered nodes of Binary Tree (Revise Sum method)
 4. Check if two nodes are cousins in a Binary Tree (Revise getParent method)
 5. Check if removing an edge can divide a Binary Tree in two halves (Revise size method)
+6. Check if a binary tree is subtree of another binary tree(Revise isSame function)
+7. Print the longest leaf to leaf path in a Binary tree.
+8. Print all root to leaf paths with there relative positions
