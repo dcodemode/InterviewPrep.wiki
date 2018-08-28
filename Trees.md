@@ -25,5 +25,7 @@
 6. [Check if a binary tree is subtree of another binary tree(Revise isSame function)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/CheckBinaryTreeIsSubtreeOfAnotherBinaryTree.java)
 7. [Check if Binary Tree is Full Binary Tree](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/CheckBinaryTreeIsFullTree.java)
 8. [Check if Binary Tree is Perfect Binary Tree(Revise depth function)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/CheckBinaryTreeIsPerfect.java)
-9. Print the longest leaf to leaf path in a Binary tree (To Do)
 10. Print all root to leaf paths with there relative positions (To Do)
+11. [Check if there is a root to leaf path with given sequence](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/CheckIfRootToLeafPathWithGivenSequence.java)
+12. [Check if root to leaf path sum equal to a given number](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/CheckIfRootToLeafPathSumEqualToGivenNumber.java)
+13. [Given a binary tree, print out all of its root-to-leaf paths one per line (TO-DO)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/FindAllRootToLeafPaths.java)
