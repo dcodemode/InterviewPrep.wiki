@@ -1,6 +1,3 @@
-
-## Trees
-
 **_Traversal:_**
 1. [BFS Traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/BFS.java)
 2. [DFS Traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/DFS.java)
