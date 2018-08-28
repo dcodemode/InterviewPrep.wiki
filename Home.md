@@ -7,4 +7,4 @@
 * Stack
 * Queue
 * [Tree](https://github.com/dvpenmetsa/InterviewPrep/wiki/Trees)
-* Trie
+* [Trie](https://github.com/dvpenmetsa/InterviewPrep/wiki/Trie)
