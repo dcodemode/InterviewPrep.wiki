@@ -1,0 +1,6 @@
+1. [Build Queue using stack](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/queue/BuildQueueUsingStack.java)
+2. [Build Queue using one stack](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/queue/BuildQueueUsingOneStack.java)
+3. [Build Queue using array](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/queue/QueueUsingArray.java)
+4. [Build Queue using circular array](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/queue/CircularQueue.java)
+5. Dequeue(To-Do)
+6. [LRU Cache](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/queue/LRU.java)
