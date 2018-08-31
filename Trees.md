@@ -9,6 +9,7 @@
 6. [PreOrder Iterative](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/PreOrderIterative.java)
 7. [PostOrder Iterative](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/PostOrderIterative.java)
 8. [Reverse LevelOrder Traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ReverseLevelOrder.java)
+9. Diameter of Binary Tree (To Do)
 
 **_Construction:_**
 1. [Construct a tree given in-order and preorder traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructTreeGivenInorderPreorder.java)
@@ -17,6 +18,7 @@
 4. [Construct Special Binary Tree from given In-order traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructSpecialBinaryTreeGivenInorderTraversal.java)
 5. [Construct Binary Tree from String with bracket representation (To Do)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructBinaryTreeGivenBracketRepresentation.java)
 6. Convert a given Binary Tree to Doubly Linked List (To Do)
+
 
 **_Checking:_**
 1. [Check for Children Sum Property in a Binary Tree](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/CheckFromChildSumProperty.java)
@@ -33,6 +35,10 @@
 13. Given a binary tree, print out all of its root-to-leaf paths one per line (To Do)
 14. [Lowest Common Ancestor in a Binary Tree](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/LowestCommonAncestorBinaryTree.java)
 15. [Find the distance between two keys in a binary tree (Revise distanceFromRoot2Node)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/DistanceBetweenTwoNodeInBinaryTree.java)
+16. Print Binary from Side, Up, Bottom, Right view (To Do)
+17. Print Binary Tree in Spiral Order (To Do)
 
 # Binary Search Tree
 1. [Construct BST given preorder traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructBSTGivenPreOrder.java)
+2. LCA of BST(To Do)
+3. Check if Binary tree is a BST (To Do)
