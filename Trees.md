@@ -34,5 +34,5 @@
 14. [Lowest Common Ancestor in a Binary Tree](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/LowestCommonAncestorBinaryTree.java)
 15. [Find the distance between two keys in a binary tree (Revise distanceFromRoot2Node)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/DistanceBetweenTwoNodeInBinaryTree.java)
 
-#Binary Search Tree
+# Binary Search Tree
 1. [Construct BST given preorder traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructBSTGivenPreOrder.java)
