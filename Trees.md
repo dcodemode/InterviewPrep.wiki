@@ -30,4 +30,4 @@
 12. [Check if root to leaf path sum equal to a given number](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/CheckIfRootToLeafPathSumEqualToGivenNumber.java)
 13. Given a binary tree, print out all of its root-to-leaf paths one per line (To Do)
 14. [Lowest Common Ancestor in a Binary Tree](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/LowestCommonAncestorBinaryTree.java)
-15. [Find the distance between two keys in a binary tree(Revise distanceFromRoot2Node)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/DistanceBetweenTwoNodeInBinaryTree.java)
+15. [Find the distance between two keys in a binary tree (Revise distanceFromRoot2Node)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/DistanceBetweenTwoNodeInBinaryTree.java)
