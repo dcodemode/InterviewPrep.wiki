@@ -1,3 +1,5 @@
+# Binary Tree
+
 **_Traversal:_**
 1. [BFS Traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/BFS.java)
 2. [DFS Traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/DFS.java)
@@ -31,3 +33,6 @@
 13. Given a binary tree, print out all of its root-to-leaf paths one per line (To Do)
 14. [Lowest Common Ancestor in a Binary Tree](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/LowestCommonAncestorBinaryTree.java)
 15. [Find the distance between two keys in a binary tree (Revise distanceFromRoot2Node)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/DistanceBetweenTwoNodeInBinaryTree.java)
+
+#Binary Search Tree
+1. [Construct BST given preorder traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructBSTGivenPreOrder.java)
