@@ -39,6 +39,7 @@
 17. Print Binary Tree in Spiral Order (To Do)
 
 # Binary Search Tree
-1. [Construct BST given preorder traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructBSTGivenPreOrder.java)
-2. LCA of BST(To Do)
-3. Check if Binary tree is a BST (To Do)
+1. [Search in BST](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/CheckIfNodeExistsBST.java)
+2. [Construct BST given preorder traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructBSTGivenPreOrder.java)
+3. [LCA of BST](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/LeastCommonAncestorBST.java)
+3. [Check if Binary tree is a BST](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ValidateBinarySearchTree.java)
