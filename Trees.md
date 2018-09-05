@@ -13,11 +13,12 @@
 
 **_Construction:_**
 1. [Construct a tree given in-order and preorder traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructTreeGivenInorderPreorder.java)
-2. [Construct a tree from In-order and Level order traversals](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructTreeFromInOrderLevelOrder.java)
-3. [Construct Complete binary from a Linked List](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructCompleteBinaryTreeFromLinkedList.java)
-4. [Construct Special Binary Tree from given In-order traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructSpecialBinaryTreeGivenInorderTraversal.java)
-5. [Construct Binary Tree from String with bracket representation (To Do)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructBinaryTreeGivenBracketRepresentation.java)
-6. Convert a given Binary Tree to Doubly Linked List (To Do)
+2. [Construct a binary tree give preorder and postorder](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructTreeGivenPreorderPostorder.java)
+3. Construct a tree from In-order and Level order traversals (To Do)
+4. [Construct Complete binary from a Linked List](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructCompleteBinaryTreeFromLinkedList.java)
+5. [Construct Special Binary Tree from given In-order traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructSpecialBinaryTreeGivenInorderTraversal.java)
+6. [Construct Binary Tree from String with bracket representation (To Do)](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ConstructBinaryTreeGivenBracketRepresentation.java)
+7. Convert a given Binary Tree to Doubly Linked List (To Do)
 
 
 **_Checking:_**
