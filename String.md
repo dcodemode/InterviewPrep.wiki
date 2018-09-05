@@ -13,7 +13,7 @@
 12. [Check if the given string is palindrome, if you can delete at most 1 character](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/string/ValidatePalindrome2.java)
 13. [Construct String from a binary tree(To Do)]
 14. [Find the smallest window in a string containing all characters of another string](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/string/FindSmallestWindowContainingAllCharacters.java)
-15. [Count all possible substrings that has exactly k distinct characters](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/string/FindSmallestWindowContainingAllCharacters.java)
+15. [Count all possible substrings that has exactly k distinct characters](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/string/CountNumberOfSubStringWithKDiffCharacters.java)
 16. [KMP Pattern Search](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/string/KMPSearch.java)
 17. [Find longest palindrome subsequence](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/string/FindLongestPalindromeSubstring.java)
 18. [Longest Substring without repeating characters](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/string/LongestSubstringWithOutRepeatingCharacters.java)
