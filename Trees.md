@@ -3,11 +3,11 @@
 **_Traversal:_**
 1. [BFS Traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/BFS.java)
 2. [DFS Traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/DFS.java)
-3. [InOrder Iterative Traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/InOrderIterative.java)
-4. [InOrder Morris Traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/InOrderMorrisTraversal.java)
-5. [Print LevelOrder LineByLine](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/LevelOrderLineByLine.java)
-6. [PreOrder Iterative](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/PreOrderIterative.java)
-7. [PostOrder Iterative](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/PostOrderIterative.java)
+3. [InOrder Iterative](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/InOrderIterative.java)
+4. [PreOrder Iterative](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/PreOrderIterative.java)
+5. [PostOrder Iterative](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/PostOrderIterative.java)
+6. [InOrder/PreOrder Morris Traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/InOrderMorrisTraversal.java)
+7. [Print LevelOrder LineByLine](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/LevelOrderLineByLine.java)
 8. [Reverse LevelOrder Traversal](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/tree/ReverseLevelOrder.java)
 9. Diameter of Binary Tree (To Do)
 
