@@ -6,7 +6,7 @@
 6. [Design a stack with operations on middle element](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/stack/MiddleElementOperations.java)
 7. [Sort Stack](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/stack/SortStack.java)
 8. [How to efficiently implement k stacks in a single array](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/stack/KStacks.java)
-9. Implement stack using One Queue(To Do)
+9. [Implement stack using One Queue](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/stack/BuildStackUsingOneQueue.java)
 10. [The Stock Span Problem](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/stack/StockSpan.java)
 11. [Check for balanced parentheses in an expression](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/stack/BalanceParentheses.java)
 12. [Next Greater Element](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/stack/NextGreatestElement.java)
