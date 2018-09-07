@@ -5,7 +5,7 @@
 5. [Fibonacci Numbers](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/algo/dynamicprogramming/FibonacciNumbers.java)
 6. [Given an array of + & - numbers, arrange them such that all - integers appear before all the + integers](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/Rearrange.java)
 7. [Given a sorted array of positive integers, rearrange the array alternately](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/RearangeMaxMin.java)
-8. [Rearrange Positive Negative Numbes](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/RearrangePositiveNegativeNumbes.java)
+8. [Given array with + & - integers, place all negative element at the end of array without changing](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/RearrangePositiveNegativeNumbes.java)
 9. [Move Negative Elements](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/MoveNegativeElements.java)
 10. [Reverse](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/Reverse.java)
 11. [Sort Array In WaveForm](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/SortArrayInWaveForm.java)
