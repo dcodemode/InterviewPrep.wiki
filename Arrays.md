@@ -4,7 +4,7 @@
 4. [Given a rotated sorted array, perform search in O(log n) time](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/SearchRotateArray.java)
 5. [Fibonacci Numbers](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/algo/dynamicprogramming/FibonacciNumbers.java)
 6. [Given an array of + & - numbers, arrange them such that all - integers appear before all the + integers](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/Rearrange.java)
-7. [RearangeMaxMin](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/RearangeMaxMin.java)
+7. [Given a sorted array of positive integers, rearrange the array alternately](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/RearangeMaxMin.java)
 8. [Rearrange Positive Negative Numbes](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/RearrangePositiveNegativeNumbes.java)
 9. [Move Negative Elements](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/MoveNegativeElements.java)
 10. [Reverse](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/Reverse.java)
