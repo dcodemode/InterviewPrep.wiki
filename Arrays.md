@@ -9,7 +9,7 @@
 9. [Given array with + & - integers, Rearrange the array elements so that positive and negative numbers are placed alternatively](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/RearrangePositiveNegativeNumbes.java)
 10. [Given array with + & - integers, place all negative element at the end of array without changing the order of + & - integers](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/MoveNegativeElements.java)
 11. [Sort Array In WaveForm](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/SortArrayInWaveForm.java)
-12. [Size 3 Sorted Subsequence](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/Size3SortedSubsequence.java)
+12. [Given an array of n integers, find the 3 elements such that a[i] < a[j] < a[k]](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/Size3SortedSubsequence.java)
 13. [Max Subarray Sum](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/algo/divideconquer/MaxSubarraySum.java)
 14. [Three Way Partition](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/ThreeWayPartition.java)
 15. [Sum1](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/Sum1.java)
