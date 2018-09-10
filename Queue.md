@@ -3,4 +3,4 @@
 3. [Build Queue using array](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/queue/QueueUsingArray.java)
 4. [Build Queue using circular array](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/queue/CircularQueue.java)
 5. Dequeue (To-Do)
-6. [LRU Cache](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/queue/LRU.java)
+6. [LRU Cache](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/queue/LruCache.java)
