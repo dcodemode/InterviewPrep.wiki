@@ -21,3 +21,4 @@
 21. [Longest Bitonic Subsequence](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/algo/dynamicprogramming/LongestBitonicSubsequence.java)
 22. [Largest Sum Contiguous Subarray](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/algo/dynamicprogramming/LargestSumContiguousSubarray.java)
 23. [Largest Product Contiguous Subarray](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/algo/dynamicprogramming/LargestProductContiguousSubarray.java)
+24. [Merge Sorted arrays](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/MergeSortedArrays.java)
