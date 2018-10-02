@@ -26,30 +26,29 @@
 25. [The sum list is linked list representation of addition of two input numbers](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/AddTwoNumbers2.java)
 26. [Merge sort of linked list recursive](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/MergeSortRecursive.java)
 27. [Merge sort of linked list iteratively](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/MergeSortIterative.java)
-28. MergeSortedLinkedListReverseOrder
-29. MergeKSorted
-30. MergeSortedLinkedLists
-31. MergeTwoListsAlternatively
-32. FlattenLinkedList
-33. FlattenMultilayerLinkedList
-34. SortedLinkedListIntersection
-35. RandomNode
-36. RearrangeLinkedList
-37. RemoveDupsSorted
-38. RemoveDupsUnsorted
-39. IntersectionNode
-40. IsPalindrome
-41. LastToFirst
-42. TripletThreeLinkedLists
-43. UnionAndIntersection
-44. LineSegmentRemoveMiddlePoints
+28. [Merge two sorted linked lists such that merged list is in reverse order](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/MergeSortedLinkedListReverseOrder.java)
+29. [Merge K sorted linked lists](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/MergeKSorted.java)
+30. [Merge two sorted linked lists](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/MergeSortedLinkedLists.java)
+31. [Merge a linked list into another linked list at alternate positions](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/MergeTwoListsAlternatively.java)
+32. [FlattenLinkedList](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/FlattenLinkedList.java)
+33. [Flatten a multilevel linked list](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/FlattenMultilayerLinkedList.java)
+34. [Intersection of two Sorted linked lists](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/SortedLinkedListIntersection.java)
+35. Select a Random Node from a Singly Linked List(To Do)
+36. [Rearrange the nodes in the list so that the new formed list is : L0 -> Ln -> L1 -> Ln-1 -> L2 -> Ln-2](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/RearrangeLinkedList.java)
+37. [Remove duplicate from a sorted linked list](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/RemoveDupsSorted.java)
+38. [Remove duplicate from a un-sorted linked list](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/RemoveDupsUnsorted.java)
+39. [Given two singly linked lists find intersecton node](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/IntersectionNode.java)
+40. [Check if give linked list is palindrome](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/IsPalindrome.java)
+41. [Moves last element to front](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/LastToFirst.java)
+42. [Find a triplet from three linked lists with sum equal to a given number](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/TripletThreeLinkedLists.java)
+43. [Union and Intersection of two Linked Lists](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/UnionAndIntersection.java)
+44. [Given a linked list of line segments, remove middle points](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/LineSegmentRemoveMiddlePoints.java)
 
 ### Doubly Linked List
-1. DoublyLinkedList
-2. ArbitraryPointerToNextHigh
-3. CloneLLWithRandomPointer1
-4. CloneLLWithRandomPointer2
-
+1. [Doubly linked list](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/doubly/DoublyLinkedList.java)
+2. [Point to next higher value node in a linked list with an arbitrary pointer](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/doubly/ArbitraryPointerToNextHigh.java)
+3. [Clone a linked list with next and random pointer | Set 1](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/doubly/CloneLLWithRandomPointer1.java)
+4. [Clone a linked list with next and random pointer | Set 2](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/doubly/CloneLLWithRandomPointer2.java)
 
 
 
