@@ -1,12 +1,12 @@
 ### Singly Linked List
-1. SwapNode
-2. SwapPairs
-3. SwapPairs2
-4. LengthOfLinkedList
-5. Rotate
-6. IdenticalLists
-7. CountDuplicateElements
-8. PrintReverse
+1. [Swap node in a Linked List](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/SwapNode.java)
+2. [Swap every two adjacent nodes](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/SwapPairs.java)
+3. [Swap elements pairwise in a Linked List](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/SwapPairs2.java)
+4. [Length of a linked list](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/LengthOfLinkedList.java)
+5. [Rotate given linked list counter-clockwise by k nodes](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/Rotate.java)
+6. [Write a function to check if the given two linked lists are identical](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/IdenticalLists.java)
+7. [Counts the number of times a given number occurs](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/CountDuplicateElements.java)
+8. [Reverse a given node of a linked list](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/linkedlist/singly/PrintReverse.java)
 9. ReverseLinkedList
 10. ReverseKAlt
 11. ReverseKNodesRecursive
@@ -49,7 +49,6 @@
 2. ArbitraryPointerToNextHigh
 3. CloneLLWithRandomPointer1
 4. CloneLLWithRandomPointer2
-
 
 
 
