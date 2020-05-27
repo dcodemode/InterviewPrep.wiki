@@ -3,7 +3,7 @@
 1. [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string)
 1. [Rotates array by d elements](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/RotateArray.java)
 1. [Reverse Words in a String I](https://leetcode.com/problems/reverse-words-in-a-string)
-1. [The array has been rotated (anti-clockwise) k number of times. Given such an array, find the value of k.](https://github.com/dvpenmetsa/InterviewPrep//master/src/learn/ds/array/FindRotationCount.java)
+1. [The array has been rotated (anti-clockwise) k number of times. Given such an array, find the value of k.](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/FindRotationCount.java)
 1. [Given a rotated sorted array, perform search in O(log n) time](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/SearchRotateArray.java)
 1. [Fibonacci Numbers](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/algo/dynamicprogramming/FibonacciNumbers.java)
 1. [Given an array of + & - numbers, arrange them such that all - integers appear before all the + integers](https://github.com/dvpenmetsa/InterviewPrep/blobter/src/learn/ds/array/Rearrange.java)
