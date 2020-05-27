@@ -1,5 +1,6 @@
 1. [Circular Array](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/CircularArray.java)
 1. [Reverse a given array](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/Reverse.java)
+1. [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string)
 1. [Write a function that rotates array[] by d elements](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/RotateArray.java)
 1. [The array has been rotated (anti-clockwise) k number of times. Given such an array, find the value of k.](https://github.com/dvpenmetsa/InterviewPrep//master/src/learn/ds/array/FindRotationCount.java)
 1. [Given a rotated sorted array, perform search in O(log n) time](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/SearchRotateArray.java)
