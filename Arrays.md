@@ -15,6 +15,7 @@
 1. [Maximize sum of consecutive differences in a circular array](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/MaxSum.java)
 1. [Given an array A[] and a number x, check for pair in A[] with sum as x](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/Sum1.java)
 1. [Max Subarray Sum](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/algo/divideconquer/MaxSubarraySum.java)
+1. [Max Subarray Sum Circular Array](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/MaxSumCircularSubArray.java)
 1. [Dutch National Flag Problem](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/DutchNationalFlagProblem.java)
 1. [Partition Problem](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/PartitionProblem.java)
 1. [Three Way Partition](https://github.com/dvpenmetsa/InterviewPrep/blob/master/src/learn/ds/array/ThreeWayPartition.java)
