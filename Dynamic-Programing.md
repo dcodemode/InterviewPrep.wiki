@@ -1,4 +1,4 @@
-### 1-D Dynamic Programming Problems
+### 1-D DP
 1. House Robber
 2. Min Cost Climbing Stairs
 3. N-th Tribonacci Number
