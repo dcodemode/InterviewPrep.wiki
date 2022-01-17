@@ -9,4 +9,5 @@
 * [Matrix](https://github.com/dvpenmetsa/InterviewPrep/wiki/Matrix)
 * [Tree](https://github.com/dvpenmetsa/InterviewPrep/wiki/Trees)
 * [Trie](https://github.com/dvpenmetsa/InterviewPrep/wiki/Trie)
+* [Graph](https://github.com/dvpenmetsa/InterviewPrep/wiki/Graph)
 * [Dynamic Programing](https://github.com/dvpenmetsa/InterviewPrep/wiki/Dynamic-Programing)
