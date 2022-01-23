@@ -11,3 +11,4 @@
 * [Trie](https://github.com/dvpenmetsa/InterviewPrep/wiki/Trie)
 * [Graph](https://github.com/dvpenmetsa/InterviewPrep/wiki/Graph)
 * [Dynamic Programing](https://github.com/dvpenmetsa/InterviewPrep/wiki/Dynamic-Programing)
+* [Heap](https://github.com/dvpenmetsa/InterviewPrep/wiki/Heap)
